@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 
 interface Testimonial {
   name: string;
@@ -52,13 +52,36 @@ const AVATARS = [
 
 function TestimonialsCarousel() {
   const [activeIndex, setActiveIndex] = useState(0);
+  const trackRef = useRef<HTMLDivElement>(null);
+
+  const goToSlide = (idx: number) => {
+    setActiveIndex(idx);
+    const track = trackRef.current;
+    if (track && track.scrollWidth > track.clientWidth + 2) {
+      track.scrollTo({
+        left: idx * track.clientWidth,
+        behavior: 'smooth',
+      });
+    }
+  };
+
+  const handleTrackScroll = () => {
+    const track = trackRef.current;
+    if (!track || track.clientWidth === 0 || track.scrollWidth <= track.clientWidth + 2) {
+      return;
+    }
+    const nextIdx = Math.round(track.scrollLeft / track.clientWidth);
+    if (nextIdx >= 0 && nextIdx < TESTIMONIALS.length && nextIdx !== activeIndex) {
+      setActiveIndex(nextIdx);
+    }
+  };
 
   const goPrev = () => {
-    setActiveIndex((prev) => (prev === 0 ? TESTIMONIALS.length - 1 : prev - 1));
+    goToSlide(activeIndex === 0 ? TESTIMONIALS.length - 1 : activeIndex - 1);
   };
 
   const goNext = () => {
-    setActiveIndex((prev) => (prev === TESTIMONIALS.length - 1 ? 0 : prev + 1));
+    goToSlide(activeIndex === TESTIMONIALS.length - 1 ? 0 : activeIndex + 1);
   };
 
   return (
@@ -96,12 +119,15 @@ function TestimonialsCarousel() {
           aria-roledescription="carousel"
           aria-label="Client testimonials"
         >
-          <div className="carousel-inner testimonial-carousel-inner">
+          <div
+            ref={trackRef}
+            onScroll={handleTrackScroll}
+            className="carousel-inner testimonial-carousel-inner"
+          >
             {TESTIMONIALS.map((item, idx) => (
               <div
                 key={item.name}
                 className={`carousel-item testimonial-carousel-item ${idx === activeIndex ? 'active' : ''}`}
-                aria-hidden={idx !== activeIndex}
               >
                 <div className="row g-4 align-items-stretch">
                   <div className="col-md-4 col-lg-3">
@@ -148,7 +174,7 @@ function TestimonialsCarousel() {
                 <button
                   key={item.name}
                   type="button"
-                  onClick={() => setActiveIndex(idx)}
+                  onClick={() => goToSlide(idx)}
                   aria-label={`Show testimonial ${idx + 1}: ${item.name}`}
                   aria-selected={idx === activeIndex}
                   role="tab"

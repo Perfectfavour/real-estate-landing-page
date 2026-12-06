@@ -315,27 +315,53 @@ select:focus-visible {
   }
 }
 
-/* Keep carousel height locked to the tallest slide */
+/* Keep carousel height locked to the tallest slide while allowing sideways scroll */
 .testimonial-carousel-inner {
-  display: grid;
-  grid-template-columns: 1fr;
+  display: flex;
+  align-items: stretch;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.testimonial-carousel-inner::-webkit-scrollbar {
+  display: none;
 }
 
 .testimonial-carousel-item {
-  grid-area: 1 / 1;
-  display: block !important;
+  flex: 0 0 100%;
+  width: 100%;
+  display: flex !important;
   float: none !important;
   margin-right: 0 !important;
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-  transition: opacity 0.3s ease, visibility 0.3s ease;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
 }
 
-.testimonial-carousel-item.active {
-  opacity: 1;
-  visibility: visible;
-  pointer-events: auto;
-  position: relative;
-  z-index: 1;
+
+@media (max-width: 767.98px) {
+  .testimonial-carousel-inner {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .testimonial-carousel-inner::-webkit-scrollbar {
+    display: none;
+  }
+
+  .testimonial-carousel-item {
+    grid-area: auto;
+    flex: 0 0 100%;
+    width: 100%;
+    scroll-snap-align: start;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    position: relative;
+  }
 }
