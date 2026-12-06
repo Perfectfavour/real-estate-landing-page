@@ -6,11 +6,12 @@ function Hero() {
   };
 
   return (
-    <section className="position-relative d-flex flex-column justify-content-end min-vh-100 text-white pt-5" >
+    <section className="hero-section position-relative d-flex flex-column justify-content-end min-vh-100 text-white">
       <img
-        src="/images/hero-villa.jpg"
+        src="/images/hero-villa.webp"
         className="position-absolute top-0 start-0 w-100 h-100 object-fit-cover"
         alt="Modern luxury villa at dusk"
+        decoding="async"
         fetchPriority="high"
       />
 
@@ -24,7 +25,7 @@ function Hero() {
 
       <div className="container position-relative px-3 px-lg-4 pb-4 pb-lg-5">
         <div className="col-lg-8">
-          <h1 className="display-1 fw-semibold lh-sm mb-3">
+          <h1 className="hero-title fw-semibold lh-sm mb-3">
             Build Your Future.
             <br />
             Own Your Space.

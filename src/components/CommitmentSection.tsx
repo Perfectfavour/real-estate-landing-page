@@ -3,15 +3,15 @@ import Button from "./Button";
 
 const COMMITMENT_IMAGES = [
     {
-        src: '/images/commitment-house.jpg',
+        src: '/images/commitment-house.webp',
         alt: 'Brick and stone suburban home with front lawn',
     },
     {
-        src: '/images/prop-5.jpg',
+        src: '/images/prop-5.webp',
         alt: 'Classic two-story residence with wraparound porch',
     },
     {
-        src: '/images/prop-2.jpg',
+        src: '/images/prop-2.webp',
         alt: 'Contemporary minimalist white residential building',
     },
 ];
@@ -30,7 +30,7 @@ function CommitmentSection() {
             <div className="container px-3 px-lg-4">
                 <div className="row align-items-center g-4 mb-4 mb-lg-5">
                     <div className="col-lg-5">
-                        <h2 className="display-6 fw-semibold lh-sm mb-0">
+                        <h2 className="section-heading fw-semibold lh-sm mb-0">
                             Our Commitment to
                             <br />
                             Your Real Estate Success
@@ -41,7 +41,7 @@ function CommitmentSection() {
                         <div className="row g-3 text-center">
                             {STATS.map((stat) => (
                                 <div key={stat.label} className="col-4">
-                                    <div className="fs-2 fw-semibold lh-1 mb-1">
+                                    <div className="stats-value fw-semibold lh-1 mb-1">
                                         {stat.value}
                                         <span className="text-warning">+</span>
                                     </div>
@@ -61,6 +61,8 @@ function CommitmentSection() {
                             <img
                                 src={COMMITMENT_IMAGES[activeIndex].src}
                                 alt={COMMITMENT_IMAGES[activeIndex].alt}
+                                loading="lazy"
+                                decoding="async"
                                 className="w-100 h-100 object-fit-cover"
                             />
 
@@ -79,6 +81,8 @@ function CommitmentSection() {
                                         <img
                                             src={img.src}
                                             alt=""
+                                            loading="lazy"
+                                            decoding="async"
                                             className="w-100 h-100 object-fit-cover d-block"
                                         />
                                     </button>

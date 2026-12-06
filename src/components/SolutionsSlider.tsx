@@ -10,25 +10,25 @@ interface SolutionItem {
 const SOLUTIONS: SolutionItem[] = [
   {
     title: 'Real Estate Consulting',
-    image: '/images/service-consulting.jpg',
+    image: '/images/service-consulting.webp',
     alt: 'Bright modern living room showcasing residential consulting',
     href: '#contact',
   },
   {
     title: 'Credit Intermediation',
-    image: '/images/service-credit.jpg',
+    image: '/images/service-credit.webp',
     alt: 'House model and architectural blueprint with magnifying glass',
     href: '#contact',
   },
   {
     title: 'Construction and Renovation',
-    image: '/images/service-construction.jpg',
+    image: '/images/service-construction.webp',
     alt: 'Tower cranes over modern multi-story construction site',
     href: '#contact',
   },
   {
     title: 'Real Estate Management',
-    image: '/images/blog-2.jpg',
+    image: '/images/blog-2.webp',
     alt: 'Modern glass high-rise commercial towers',
     href: '#contact',
   },
@@ -51,13 +51,13 @@ function SolutionsSlider() {
     <section id="services" className="solutions-section position-relative">
       <div className="container position-relative z-1 px-3 px-lg-4">
         <div className="solutions-header d-flex justify-content-between align-items-end gap-3">
-          <h2 className="display-6 fw-semibold lh-sm text-dark mb-0">
+          <h2 className="section-heading fw-semibold lh-sm text-dark mb-0">
             Expert Solutions for
             <br />
             Real Estate Needs
           </h2>
 
-          <div className="d-flex align-items-center gap-2">
+          <div className="d-none d-md-flex align-items-center gap-2">
             <button
               type="button"
               onClick={() => scrollTrack('prev')}
@@ -105,6 +105,8 @@ function SolutionsSlider() {
               <img
                 src={item.image}
                 alt={item.alt}
+                loading="lazy"
+                decoding="async"
                 className="w-100 object-fit-cover flex-shrink-0"
                 style={{ height: '220px' }}
               />

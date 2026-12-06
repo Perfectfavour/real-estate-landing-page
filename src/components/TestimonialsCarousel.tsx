@@ -14,7 +14,7 @@ const TESTIMONIALS: Testimonial[] = [
     role: 'Home Buyer',
     quote:
       "Working with Havenly's Real Estate Consulting team was an absolute pleasure! They guided us through the entire buying process, providing invaluable insights and ensuring we found our dream home. Their expertise and commitment to our needs made all the difference!",
-    image: '/images/testimonial-emily.jpg',
+    image: '/images/testimonial-emily.webp',
     alt: 'Emily R., satisfied home buyer portrait',
   },
   {
@@ -22,7 +22,7 @@ const TESTIMONIALS: Testimonial[] = [
     role: 'Property Investor',
     quote:
       'Havenly helped us identify high-yield residential developments ahead of the market curve. Their financial transparency and construction quality exceeded every benchmark we set for our portfolio.',
-    image: '/images/prop-2.jpg',
+    image: '/images/prop-2.webp',
     alt: 'Contemporary city living investment property',
   },
   {
@@ -30,7 +30,7 @@ const TESTIMONIALS: Testimonial[] = [
     role: 'Urban Homeowner',
     quote:
       'From initial consultation to handover day, every milestone was delivered on schedule. The natural light, acoustic insulation, and neighborhood amenities make coming home effortless.',
-    image: '/images/blog-1.jpg',
+    image: '/images/blog-1.webp',
     alt: 'Bright modern apartment living room interior',
   },
   {
@@ -38,16 +38,16 @@ const TESTIMONIALS: Testimonial[] = [
     role: 'Commercial Partner',
     quote:
       'Partnering with Havenly on our mixed-use workspace transformed how our team collaborates. Their architectural precision and sustainable design standards set them apart.',
-    image: '/images/prop-4.jpg',
+    image: '/images/prop-4.webp',
     alt: 'Modern city apartment and commercial facade',
   },
 ];
 
 const AVATARS = [
-  '/images/avatar-1.jpg',
-  '/images/avatar-2.jpg',
-  '/images/avatar-3.jpg',
-  '/images/avatar-4.jpg',
+  '/images/avatar-1.webp',
+  '/images/avatar-2.webp',
+  '/images/avatar-3.webp',
+  '/images/avatar-4.webp',
 ];
 
 function TestimonialsCarousel() {
@@ -65,7 +65,7 @@ function TestimonialsCarousel() {
     <section className="py-5 my-lg-4">
       <div className="container px-3 px-lg-4">
         <div className="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4 mb-lg-5">
-          <h2 className="display-6 fw-semibold text-dark mb-0">What Our Client Say</h2>
+          <h2 className="section-heading fw-semibold text-dark mb-0">What Our Client Say</h2>
 
           <div className="d-flex align-items-center gap-3">
             <div className="d-flex align-items-center">
@@ -74,6 +74,8 @@ function TestimonialsCarousel() {
                   key={src}
                   src={src}
                   alt=""
+                  loading="lazy"
+                  decoding="async"
                   className="rounded-circle object-fit-cover border border-2 border-white shadow-sm"
                   style={{
                     width: '36px',
@@ -103,12 +105,13 @@ function TestimonialsCarousel() {
               >
                 <div className="row g-4 align-items-stretch">
                   <div className="col-md-4 col-lg-3">
-                    <div className="rounded-3 overflow-hidden h-100" style={{ minHeight: '320px' }}>
+                    <div className="rounded-3 overflow-hidden h-100 testimonial-portrait-wrap">
                       <img
                         src={item.image}
                         alt={item.alt}
-                        className="w-100 h-100 object-fit-cover d-block"
-                        style={{ maxHeight: '380px' }}
+                        loading="lazy"
+                        decoding="async"
+                        className="w-100 h-100 object-fit-cover d-block testimonial-portrait-img"
                       />
                     </div>
                   </div>
@@ -123,7 +126,7 @@ function TestimonialsCarousel() {
                         >
                           &ldquo;
                         </div>
-                        <blockquote className="fs-4 fw-medium lh-base text-dark mb-4">
+                        <blockquote className="testimonial-quote fw-medium lh-base text-dark mb-4">
                           {item.quote}&rdquo;
                         </blockquote>
                       </div>
@@ -139,7 +142,7 @@ function TestimonialsCarousel() {
             ))}
           </div>
 
-          <div className="d-flex justify-content-end align-items-center gap-4 mt-4">
+          <div className="d-flex justify-content-center justify-content-md-end align-items-center gap-4 mt-4">
             <div className="d-flex align-items-center gap-2" role="tablist" aria-label="Slide selector">
               {TESTIMONIALS.map((item, idx) => (
                 <button
@@ -165,7 +168,7 @@ function TestimonialsCarousel() {
               ))}
             </div>
 
-            <div className="d-flex align-items-center gap-2">
+            <div className="d-none d-md-flex align-items-center gap-2">
               <button
                 type="button"
                 onClick={goPrev}

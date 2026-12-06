@@ -6,7 +6,7 @@ function HomeProjects() {
       <div className="container px-3 px-lg-4">
         <div className="row g-4 align-items-start mb-4 mb-lg-5">
           <div className="col-lg-5">
-            <h2 className="display-6 fw-semibold lh-sm text-dark mb-0">
+            <h2 className="section-heading fw-semibold lh-sm text-dark mb-0">
               Our Amazing
               <br />
               Home Projects
@@ -30,10 +30,11 @@ function HomeProjects() {
             <article>
               <div className="rounded-3 overflow-hidden mb-3">
                 <img
-                  src="/images/project-skyline.jpg"
+                  src="/images/project-skyline.webp"
                   alt="Skyline Luxury Condominiums geometric white exterior"
-                  className="w-100 object-fit-cover d-block"
-                  style={{ height: '350px' }}
+                  loading="lazy"
+                  decoding="async"
+                  className="w-100 object-fit-cover d-block project-img-skyline"
                 />
               </div>
               <h3 className="h4 fw-semibold text-dark mb-2">Skyline Luxury Condominiums</h3>
@@ -54,10 +55,11 @@ function HomeProjects() {
             <article>
               <div className="rounded-3 overflow-hidden mb-3">
                 <img
-                  src="/images/project-tech-hub.jpg"
+                  src="/images/project-tech-hub.webp"
                   alt="Tech Hub Office Space illuminated against night sky"
-                  className="w-100 object-fit-cover d-block"
-                  style={{ height: '520px' }}
+                  loading="lazy"
+                  decoding="async"
+                  className="w-100 object-fit-cover d-block project-img-tech"
                 />
               </div>
               <h3 className="h4 fw-semibold text-dark mb-2">Tech Hub Office Space</h3>
@@ -81,10 +83,11 @@ function HomeProjects() {
             <article className="mt-lg-5">
               <div className="rounded-3 overflow-hidden mb-3">
                 <img
-                  src="/images/project-green-valley.jpg"
+                  src="/images/project-green-valley.webp"
                   alt="Green Valley Eco Homes curved white architectural facade"
-                  className="w-100 object-fit-cover d-block"
-                  style={{ height: '620px' }}
+                  loading="lazy"
+                  decoding="async"
+                  className="w-100 object-fit-cover d-block project-img-green"
                 />
               </div>
               <h3 className="h4 fw-semibold text-dark mb-2">Green Valley Eco Homes</h3>

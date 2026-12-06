@@ -12,21 +12,21 @@ const ARTICLES: BlogArticle[] = [
   {
     date: 'Dec 20, 2024',
     title: '5 Essential Real Estate Trends to Watch in 2025',
-    image: '/images/blog-1.jpg',
+    image: '/images/blog-1.webp',
     alt: 'Contemporary sunlit apartment living room',
     href: '#contact',
   },
   {
     date: 'Dec 20, 2024',
     title: 'Shaping the Future of Property Investment',
-    image: '/images/blog-2.jpg',
+    image: '/images/blog-2.webp',
     alt: 'Modern glass high-rise towers at dusk',
     href: '#contact',
   },
   {
     date: 'Dec 20, 2024',
     title: 'Transforming the Property Landscape',
-    image: '/images/blog-3.jpg',
+    image: '/images/blog-3.webp',
     alt: 'Modern architectural residence with infinity pool',
     href: '#contact',
   },
@@ -38,7 +38,7 @@ function BlogSection() {
       <div className="container px-3 px-lg-4">
         <div className="row g-4 align-items-start mb-4 mb-lg-5">
           <div className="col-lg-5">
-            <h2 className="display-6 fw-semibold lh-sm text-dark mb-0">
+            <h2 className="section-heading fw-semibold lh-sm text-dark mb-0">
               Stay Updated with the
               <br />
               Latest from EndeOnline
@@ -65,6 +65,8 @@ function BlogSection() {
                   <img
                     src={article.image}
                     alt={article.alt}
+                    loading="lazy"
+                    decoding="async"
                     className="w-100 object-fit-cover d-block"
                     style={{ height: '270px' }}
                   />

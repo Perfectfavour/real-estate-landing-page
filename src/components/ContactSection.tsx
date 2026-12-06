@@ -18,9 +18,11 @@ function ContactSection() {
   return (
     <section id="contact" className="position-relative py-5">
       <img
-        src="/images/contact-bg.jpg"
+        src="/images/contact-bg.webp"
         alt=""
         aria-hidden="true"
+        loading="lazy"
+        decoding="async"
         className="position-absolute top-0 start-0 w-100 h-100 object-fit-cover"
       />
       <div
@@ -31,7 +33,7 @@ function ContactSection() {
       <div className="container position-relative z-1 px-3 px-lg-4 py-lg-5">
         <div className="row g-4 g-lg-5 align-items-center">
           <div className="col-lg-6 text-white">
-            <h2 className="display-6 fw-semibold lh-sm mb-3">
+            <h2 className="section-heading fw-semibold lh-sm mb-3">
               Need a help to find your
               <br />
               comfort home?
@@ -47,7 +49,7 @@ function ContactSection() {
 
           <div className="col-lg-6">
             <div className="bg-white text-dark rounded-4 shadow-lg p-4 p-lg-5">
-              <h3 className="h3 fw-semibold lh-sm mb-1">
+              <h3 className="contact-form-heading fw-semibold lh-sm mb-1">
                 Haven&apos;t found what you&apos;re looking for? Fill this form
               </h3>
               <p className="text-secondary small mb-4">We will contact you in 24 hours</p>

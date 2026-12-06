@@ -67,7 +67,7 @@ function NavBar() {
           <span className="navbar-toggler-icon"></span>
         </Button>
 
-        <div className="collapse navbar-collapse" id="havenlyNavbar">
+        <div className="collapse navbar-collapse havenly-navbar-collapse" id="havenlyNavbar">
           <ul className="navbar-nav mx-auto my-3 my-lg-0 havenly-nav-pill gap-1">
             {NAV_ITEMS.map((item) => {
               const isActive = activeNav === item.key;

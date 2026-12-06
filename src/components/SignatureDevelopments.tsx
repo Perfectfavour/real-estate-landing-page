@@ -17,7 +17,7 @@ const DEVELOPMENTS: PropertyListing[] = [
   {
     id: 1,
     title: 'Modern Urban Apartments',
-    image: '/images/project-skyline.jpg',
+    image: '/images/project-skyline.webp',
     alt: 'Modern white angular urban apartment building exterior',
     sqft: '3,500 sq. ft.',
     location: 'Downtown City Center',
@@ -29,7 +29,7 @@ const DEVELOPMENTS: PropertyListing[] = [
   {
     id: 2,
     title: 'Contemporary City Living Spaces',
-    image: '/images/prop-2.jpg',
+    image: '/images/prop-2.webp',
     alt: 'Contemporary minimalist white multi-story residential building',
     sqft: '3,500 sq. ft.',
     location: 'Downtown City Center',
@@ -40,7 +40,7 @@ const DEVELOPMENTS: PropertyListing[] = [
   {
     id: 3,
     title: 'Chic Urban Residences',
-    image: '/images/blog-1.jpg',
+    image: '/images/blog-1.webp',
     alt: 'Spacious open-concept living room with panoramic city view',
     sqft: '3,500 sq. ft.',
     location: 'Downtown City Center',
@@ -51,7 +51,7 @@ const DEVELOPMENTS: PropertyListing[] = [
   {
     id: 4,
     title: 'Stylish City Apartments',
-    image: '/images/prop-4.jpg',
+    image: '/images/prop-4.webp',
     alt: 'Modern dark charcoal and white urban apartment complex',
     sqft: '3,500 sq. ft.',
     location: 'Downtown City Center',
@@ -62,7 +62,7 @@ const DEVELOPMENTS: PropertyListing[] = [
   {
     id: 5,
     title: 'Sophisticated Urban Dwellings',
-    image: '/images/prop-5.jpg',
+    image: '/images/prop-5.webp',
     alt: 'Classic white clapboard two-story residence with wraparound porch',
     sqft: '3,500 sq. ft.',
     location: 'Downtown City Center',
@@ -73,7 +73,7 @@ const DEVELOPMENTS: PropertyListing[] = [
   {
     id: 6,
     title: 'Trendy Metropolitan Homes',
-    image: '/images/blog-3.jpg',
+    image: '/images/blog-3.webp',
     alt: 'Luxury modern metropolitan villa with swimming pool',
     sqft: '3,500 sq. ft.',
     location: 'Downtown City Center',
@@ -93,7 +93,7 @@ function SignatureDevelopments() {
       <div className="container px-3 px-lg-4">
         <div className="row g-4 align-items-start mb-4 mb-lg-5">
           <div className="col-lg-5">
-            <h2 className="display-6 fw-semibold lh-sm text-dark mb-0">
+            <h2 className="section-heading fw-semibold lh-sm text-dark mb-0">
               Explore Our Signature
               <br />
               Developments
@@ -121,6 +121,8 @@ function SignatureDevelopments() {
                   <img
                     src={item.image}
                     alt={item.alt}
+                    loading="lazy"
+                    decoding="async"
                     className="w-100 object-fit-cover d-block"
                     style={{ height: '250px' }}
                   />

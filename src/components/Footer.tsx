@@ -17,7 +17,7 @@ function Footer() {
               <span>Havenly</span>
             </a>
 
-            <p className="fs-3 fw-normal lh-sm text-white mt-4 mb-4">
+            <p className="footer-tagline fw-normal lh-sm text-white mt-4 mb-4">
               We are a real estate Developer
               <br />
               based in United Kingdom
