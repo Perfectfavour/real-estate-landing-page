@@ -15,6 +15,7 @@
   --bs-light: #F3F4F6;
   --bs-light-rgb: 243, 244, 246;
   --bs-secondary-color: #5C5C60;
+  --bs-secondary-rgb: 92, 92, 96;
   --bs-body-color: #1A1A1A;
   --bs-body-font-family: 'Inter', system-ui, -apple-system, sans-serif;
 }
@@ -133,7 +134,14 @@ body {
   font-weight: 600;
 }
 
-@media (max-width: 991.98px) {
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .havenly-nav-pill .nav-link {
+    font-size: 0.8125rem;
+    padding: 0.4rem 0.65rem;
+  }
+}
+
+@media (max-width: 767.98px) {
   .havenly-navbar-collapse {
     background: rgba(20, 20, 22, 0.9);
     backdrop-filter: blur(12px);
@@ -299,9 +307,7 @@ select:focus-visible {
   .testimonial-portrait-img {
     max-height: 380px;
   }
-}
 
-@media (min-width: 992px) {
   .project-img-skyline {
     height: 350px;
   }

@@ -92,7 +92,7 @@ function SignatureDevelopments() {
     <section id="developments" className="py-5 my-lg-4">
       <div className="container px-3 px-lg-4">
         <div className="row g-4 align-items-start mb-4 mb-lg-5">
-          <div className="col-lg-5">
+          <div className="col-md-5">
             <h2 className="section-heading fw-semibold lh-sm text-dark mb-0">
               Explore Our Signature
               <br />
@@ -100,7 +100,7 @@ function SignatureDevelopments() {
             </h2>
           </div>
 
-          <div className="col-lg-7">
+          <div className="col-md-7">
             <p className="text-secondary small lh-base mb-3" style={{ maxWidth: '38rem' }}>
               At Havenly, we believe that every project tells a story. Below is a selection of
               our signature developments that embody our commitment to innovation, quality, and
@@ -113,7 +113,7 @@ function SignatureDevelopments() {
           </div>
         </div>
 
-        <div className="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <div className="row row-cols-1 row-cols-md-3 g-4">
           {DEVELOPMENTS.map((item) => (
             <div key={item.id} className="col">
               <article className="h-100 d-flex flex-column">

@@ -32,7 +32,7 @@ function PropertySearchBar({ onSearch }: PropertySearchBarProps) {
       className="bg-white text-dark rounded-3 shadow p-3 p-lg-4"
     >
       <div className="row g-3 align-items-end">
-        <div className="col-12 col-sm-6 col-lg">
+        <div className="col-12 col-sm-6 col-md">
           <label htmlFor="searchLookingFor" className="form-label fw-semibold small mb-1">
             Looking For
           </label>
@@ -51,7 +51,7 @@ function PropertySearchBar({ onSearch }: PropertySearchBarProps) {
           </div>
         </div>
 
-        <div className="col-12 col-sm-6 col-lg">
+        <div className="col-12 col-sm-6 col-md">
           <label htmlFor="searchPrice" className="form-label fw-semibold small mb-1">
             Price
           </label>
@@ -70,7 +70,7 @@ function PropertySearchBar({ onSearch }: PropertySearchBarProps) {
           </div>
         </div>
 
-        <div className="col-12 col-sm-6 col-lg">
+        <div className="col-12 col-sm-6 col-md">
           <label htmlFor="searchLocation" className="form-label fw-semibold small mb-1">
             Location
           </label>
@@ -89,7 +89,7 @@ function PropertySearchBar({ onSearch }: PropertySearchBarProps) {
           </div>
         </div>
 
-        <div className="col-12 col-sm-6 col-lg">
+        <div className="col-12 col-sm-6 col-md">
           <label htmlFor="searchPropertyType" className="form-label fw-semibold small mb-1">
             Property Type
           </label>
@@ -108,7 +108,7 @@ function PropertySearchBar({ onSearch }: PropertySearchBarProps) {
           </div>
         </div>
 
-        <div className="col-12 col-lg-auto">
+        <div className="col-12 col-md-auto">
           <Button type="submit" className="btn btn-warning w-100">
             Search Property
           </Button>

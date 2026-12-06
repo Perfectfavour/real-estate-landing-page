@@ -3,7 +3,7 @@ function Footer() {
     <footer className="bg-dark text-white pt-5 pb-4">
       <div className="container px-3 px-lg-4 pt-lg-3">
         <div className="row g-5 justify-content-between mb-5">
-          <div className="col-lg-7">
+          <div className="col-md-7">
             <a
               className="d-inline-flex align-items-center gap-2 fw-semibold text-white text-decoration-none fs-5"
               href="#"
@@ -56,7 +56,7 @@ function Footer() {
             </div>
           </div>
 
-          <div className="col-lg-3">
+          <div className="col-md-4 col-lg-3">
             <div className="small mb-3" style={{ color: '#A1A1AA' }}>
               Navigation
             </div>

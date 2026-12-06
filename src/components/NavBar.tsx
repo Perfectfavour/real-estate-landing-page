@@ -37,7 +37,7 @@ function NavBar() {
   };
 
   return (
-    <nav className="navbar navbar-expand-lg navbar-dark position-absolute top-0 start-0 end-0 z-3 py-3">
+    <nav className="navbar navbar-expand-md navbar-dark position-absolute top-0 start-0 end-0 z-3 py-3">
       <div className="container px-3 px-lg-4">
         <a
           className="navbar-brand d-flex align-items-center gap-2 fw-semibold text-white"
@@ -68,7 +68,7 @@ function NavBar() {
         </Button>
 
         <div className="collapse navbar-collapse havenly-navbar-collapse" id="havenlyNavbar">
-          <ul className="navbar-nav mx-auto my-3 my-lg-0 havenly-nav-pill gap-1">
+          <ul className="navbar-nav mx-auto my-3 my-md-0 havenly-nav-pill gap-1">
             {NAV_ITEMS.map((item) => {
               const isActive = activeNav === item.key;
               return (

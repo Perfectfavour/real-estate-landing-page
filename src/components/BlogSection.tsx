@@ -37,7 +37,7 @@ function BlogSection() {
     <section id="blog" className="py-5 my-lg-4">
       <div className="container px-3 px-lg-4">
         <div className="row g-4 align-items-start mb-4 mb-lg-5">
-          <div className="col-lg-5">
+          <div className="col-md-5">
             <h2 className="section-heading fw-semibold lh-sm text-dark mb-0">
               Stay Updated with the
               <br />
@@ -45,7 +45,7 @@ function BlogSection() {
             </h2>
           </div>
 
-          <div className="col-lg-7">
+          <div className="col-md-7">
             <p className="text-secondary small lh-base mb-3" style={{ maxWidth: '34rem' }}>
               Transforming homes, transforming lives: Havenly Real Estate&apos;s amazing home
               projects

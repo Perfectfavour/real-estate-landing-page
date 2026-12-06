@@ -29,7 +29,7 @@ function CommitmentSection() {
         <section id="about" className="py-5 my-lg-4">
             <div className="container px-3 px-lg-4">
                 <div className="row align-items-center g-4 mb-4 mb-lg-5">
-                    <div className="col-lg-5">
+                    <div className="col-md-5">
                         <h2 className="section-heading fw-semibold lh-sm mb-0">
                             Our Commitment to
                             <br />
@@ -37,7 +37,7 @@ function CommitmentSection() {
                         </h2>
                     </div>
 
-                    <div className="col-lg-7">
+                    <div className="col-md-7">
                         <div className="row g-3 text-center">
                             {STATS.map((stat) => (
                                 <div key={stat.label} className="col-4">
@@ -53,7 +53,7 @@ function CommitmentSection() {
                 </div>
 
                 <div className="row g-4 align-items-stretch">
-                    <div className="col-lg-5">
+                    <div className="col-md-5">
                         <div
                             className="position-relative rounded-4 overflow-hidden h-100"
                             style={{ minHeight: '290px' }}
@@ -91,7 +91,7 @@ function CommitmentSection() {
                         </div>
                     </div>
 
-                    <div className="col-lg-4">
+                    <div className="col-md-4">
                         <div className="bg-light rounded-4 p-4 h-100">
                             <p className="small lh-base text-body mb-0">
                                 At Havenly, we are dedicated to redefining the real estate landscape through
@@ -103,7 +103,7 @@ function CommitmentSection() {
                         </div>
                     </div>
 
-                    <div className="col-lg-3 d-flex flex-column justify-content-between gap-4">
+                    <div className="col-md-3 d-flex flex-column justify-content-between gap-4">
                         <div className="bg-light rounded-4 p-4">
                             <p className="small lh-base text-body mb-0">
                                 Our focus is not just on building properties; it&apos;s about crafting

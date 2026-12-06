@@ -24,7 +24,7 @@ function Hero() {
       ></div>
 
       <div className="container position-relative px-3 px-lg-4 pb-4 pb-lg-5">
-        <div className="col-lg-8">
+        <div className="col-md-9 col-lg-8">
           <h1 className="hero-title fw-semibold lh-sm mb-3">
             Build Your Future.
             <br />
@@ -32,7 +32,7 @@ function Hero() {
           </h1>
           <p
             className="lead fs-6 text-white mb-0"
-            style={{ maxWidth: '60rem', opacity: 0.6 }}
+            style={{ maxWidth: '60rem', opacity: 0.88 }}
           >
             Discover carefully curated properties and expertly developed communities designed for
             lasting value and an elevated lifestyle.

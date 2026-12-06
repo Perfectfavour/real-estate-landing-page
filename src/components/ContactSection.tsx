@@ -32,7 +32,7 @@ function ContactSection() {
 
       <div className="container position-relative z-1 px-3 px-lg-4 py-lg-5">
         <div className="row g-4 g-lg-5 align-items-center">
-          <div className="col-lg-6 text-white">
+          <div className="col-md-6 text-white">
             <h2 className="section-heading fw-semibold lh-sm mb-3">
               Need a help to find your
               <br />
@@ -47,7 +47,7 @@ function ContactSection() {
             </p>
           </div>
 
-          <div className="col-lg-6">
+          <div className="col-md-6">
             <div className="bg-white text-dark rounded-4 shadow-lg p-4 p-lg-5">
               <h3 className="contact-form-heading fw-semibold lh-sm mb-1">
                 Haven&apos;t found what you&apos;re looking for? Fill this form
