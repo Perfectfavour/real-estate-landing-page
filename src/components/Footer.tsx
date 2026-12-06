@@ -101,7 +101,16 @@ function Footer() {
         <hr className="border-secondary border-opacity-50 my-4" />
 
         <div className="text-center small" style={{ color: '#A1A1AA' }}>
-          &copy; {new Date().getFullYear()} Havenly Group, Inc. All rights reserved. Developed by Favour Yahaya.
+          &copy; {new Date().getFullYear()} Havenly Group, Inc. All rights reserved. Developed by{' '}
+          <a
+            href="https://github.com/Perfectfavour/real-estate-landing-page"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-white text-decoration-underline"
+          >
+            Perfect Favour
+          </a>
+          .
         </div>
       </div>
     </footer>
